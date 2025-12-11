@@ -1,9 +1,8 @@
 ![cover image](https://github.com/user-attachments/assets/0d8b8c94-0046-4045-939e-05bf8da7fa8a)
 
-# Welcome to Lanyards!
 A single curated link for Academic Researchers that aggregates your complete scholarly presence—publications, talks, affiliations, and social profiles—without re-keying info or juggling multiple scattered accounts.
 
-## Problem
+# Problem
 
 Researchers face a visibility paradox: career progression demands comprehensive online presence, but maintaining it is administratively overwhelming.
 
@@ -17,7 +16,7 @@ ORCID profiles serves institutional needs brilliantly but doesn't capture how re
 
 There's no single place that represents your complete, current scholarly identity.
 
-## A Social Solution
+# A Social Solution
 
 Lanyards is your link in bio for research—one maintained URL that automatically pulls together everything that matters.
 
@@ -28,7 +27,7 @@ Lanyards is your link in bio for research—one maintained URL that automaticall
 - Your presentation, your control: Pin important work, organise by collections, hide what's not relevant
 - Built on AT Protocol: Decentralised, open, yours—no platform lock-in
 
-### Benefits
+## Benefits
 
 - Share one URL in all your email signatures, conference bios, grant applications, social profiles...
 - New connections and collaborators see the full scope of your work immediately
@@ -36,16 +35,16 @@ Lanyards is your link in bio for research—one maintained URL that automaticall
 - Your profile stays current without constant manual updates
 - You control the narrative: what's featured, what's organised, what's visible
 
-## Why does this matter?
+# Why does this matter?
 
-### For researchers
+## For researchers
 
 Less administrative burden, better visibility, complete professional representation
 
-### For the community
+## For the community
 
 Better discovery of relevant work, including the informal contributions that drive real connections
 
-### For the ecosystem
+## For the ecosystem
 
 Open, decentralised infrastructure that serves researchers rather than institutions
