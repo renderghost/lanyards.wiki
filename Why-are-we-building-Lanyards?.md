@@ -129,21 +129,3 @@ The goal is straightforward:
 - Be discoverable when and where opportunities arise.
 
 That's why I'm building Lanyards. To solve a real problem affecting researchers. One link to make your research life easier to share.
-
-***
-
-# Get involved!
-
-## 🦋 Follow Lanyards on Bluesky
-
-> As of today, I'm very close to having a beta version that folks can play with. In the meantime follow along on Bluesky!
-
-[Lanyards — for Researchers 🧑‍🚀 (@lanyards.app)](https://bsky.app/profile/lanyards.app)
-
-## 🚧 Contribute to Code
-
-[GitHub - renderghost/lanyards: Lanyards is a dedicated profile for researchers, built on the AT Protocol](https://github.com/renderghost/lanyards)
-
-## 📣 Connect with Me
-
-[B. Prendergast 👋 (@renderg.host)](https://bsky.app/profile/renderg.host)
