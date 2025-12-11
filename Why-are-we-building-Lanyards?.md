@@ -1,18 +1,12 @@
-Every researcher I know\* faces the same problems.
+Every researcher I know faces the same problems.
 
-You need to be visible—for grants, collaborations, career advancement—but maintaining that visibility feels like a second job.
+You need to be visible—for grants, collaborations, career advancement—but maintaining that visibility feels like a second job. Your work lives across dozens of platforms: publications on ORCID, citations on Google Scholar, social presence on Twitter or Bluesky, institutional page you can't edit, conference talks that exist somewhere online... the list goes on and on.
 
-Your work lives across dozens of platforms: publications on ORCID, citations on Google Scholar, social presence on Twitter or Bluesky, institutional page you can't edit, conference talks that exist somewhere online... the list goes on and on.
-
-Keeping everything current and curated means managing each platform separately, repeatedly inputting in the same info, and battling through many systems, with different (often shitty) interfaces, using different credentials.
-
-Time spent on this is time spent not researching and publishing.
+Keeping everything current and curated means managing each platform separately, repeatedly inputting in the same info, and battling through many systems, with different (often shitty) interfaces, using different credentials. Time spent on this is time spent not researching and publishing.
 
 At conferences, people exchange contact details that lead to outdated profile pages or dead links. Hiring committees can't find recent impactful work. You lose control of your 'digital presence' when changing institutions. Infrastructure meant to support your visibility and success is actually a hindrance.
 
 I started building Lanyards because I believe researchers need one place that aggregates all of their ideas, activities and works, so that they're discoverable when opportunities arise.
-
-> \*I used to work at Morressier, a startup that tried and failed to revolutionise academic publishing, due to mismanagement. In that time, I talked with many researchers constantly about their roles as authors, reviewers and '[citizen scientists](https://en.wikipedia.org/wiki/Citizen_science)\`.
 
 # Understanding the Researcher's reality
 
