@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0d8b8c94-0046-4045-939e-05bf8da7fa8a" />
+![cover image](https://github.com/user-attachments/assets/0d8b8c94-0046-4045-939e-05bf8da7fa8a)
 
 # Welcome to Lanyards!
 A single curated link for Academic Researchers that aggregates your complete scholarly presence—publications, talks, affiliations, and social profiles—without re-keying info or juggling multiple scattered accounts.
