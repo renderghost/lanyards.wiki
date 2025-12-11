@@ -1,16 +1,14 @@
-# Roadmap
-
 > [!IMPORTANT]
 > This page is under development
 
-## Account Creation
+# Account Creation
 
 - [x] ~Sign up with App Passwords~
 - [x] Sign up with OAuth
 
 ---
 
-## Content Management
+# Content Management
 
 - [x] Bluesky stats
 - [x] Honorifics
@@ -23,7 +21,7 @@
 
 ---
 
-## Share Lanyard
+# Share Lanyard
 
 - [x] Scan QR Codes
 - [ ] Add to Address Book (Support [.vcf](https://en.wikipedia.org/wiki/VCard) contact cards)
@@ -31,7 +29,7 @@
 
 ---
 
-## Customise Profile
+# Customise Profile
 
 - [x] Dark Mode support
 - [ ] Customise Themes ☑️
