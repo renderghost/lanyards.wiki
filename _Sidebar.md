@@ -1,3 +1,5 @@
-- [Home](https://github.com/renderghost/lanyards/wiki/)
-- [Why we made Lanyards?](https://github.com/renderghost/lanyards/wiki/Why-we-made-Lanyards)
-- [Roadmap](https://github.com/renderghost/lanyards/wiki/Roadmap)
+- 🦋 [Follow @lanyards.app](https://bsky.app/profile/lanyards.app) on Bluesky
+- 📓 [Read our Blog](https://marginalia.leaflet.pub)
+- 🐞 [Report a Bug](https://github.com/renderghost/lanyards/issues/new)
+- 💬 [Start a Discussion](https://github.com/renderghost/lanyards/discussions)
+- ✨ [Suggest an Improvement](https://github.com/renderghost/lanyards/issues/new)
