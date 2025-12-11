@@ -1,5 +1,3 @@
-# Why are we building Lanyards?
-
 Every researcher I know\* faces the same problems.
 
 You need to be visible—for grants, collaborations, career advancement—but maintaining that visibility feels like a second job.
@@ -68,7 +66,9 @@ Lanyards is trying to solve one problem: researchers need professional visibilit
 
 The concept is simple. One click to sign up. One customisable page to keep current. One personal memorable link to share.
 
+```
 lanyards.app/yourname
+```
 
 The core functionality is familiar. Basic profile elements work as you'd expect: your name and honorifics, biography, photo, and verified affiliations, all editable with proper academic aesthetic.
 
@@ -129,3 +129,7 @@ The goal is straightforward:
 - Be discoverable when and where opportunities arise.
 
 That's why I'm building Lanyards. To solve a real problem affecting researchers. One link to make your research life easier to share.
+
+— Barry Prendergast, Founder
+
+[View My Lanyard](https://www.lanyards.app/renderg.host) | [My Bluesky](https://bsky.app/profile/renderg.host)
